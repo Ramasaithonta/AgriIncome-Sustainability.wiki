@@ -8,7 +8,7 @@ The overarching objectives of this project are to develop an innovative IoT-base
 Develop robust data analytic and AI-powered algorithms to process the collected data, identify patterns, predict climate-related risks, and provide tailored recommendations to farmers.
 Implement precision farming techniques, such as automated irrigation, targeted fertilizer application, and precision planting, to improve resource efficiency and optimize agricultural practices.
 Foster collaboration and knowledge sharing among farmers, agronomists, and policymakers to facilitate the adoption of sustainable and climate-resilient farming practices.
-Contribute to the global effort to enhance food security and support the transition towards a more resilient and environmentally-friendly agricultural system.
+Contribute to the global effort to enhance food security and support the transition towards a more resilient and environmentally-friendly agricultural system.
 # Problem Statement & its Evolution:
 The central problem this project aims to address is the devastating impact of climate change on global agricultural systems. As extreme weather events such as prolonged droughts, heavy rainfall, and severe storms become more frequent and intense, farmers worldwide are facing unprecedented challenges in maintaining crop yields and ensuring food security. Rising temperatures, shifting precipitation patterns, and the increased prevalence of pests and diseases are all contributing to a crisis that threatens the livelihoods of millions of farmers and the food supply for billions of people.
 The evolution of this problem can be seen in the growing frequency and severity of crop failures, livestock losses, and farmland degradation across various regions. Once-reliable growing seasons have become increasingly unpredictable, and the traditional knowledge and practices of farmers are being rendered ineffective in the face of these rapidly changing environmental conditions. This has led to a cascading effect, with reduced agricultural output driving up food prices, exacerbating food insecurity, and contributing to broader socioeconomic instability in many parts of the world.
@@ -38,7 +38,7 @@ Understand the regulatory environment related to crops production and usage. Com
 ### Development:
 Decide on the categories or dimensions that are relevant to the problem or topic. These categories should encompass different aspects or angles of the subject matter.
 Evaluate the environmental impact of the crop production process and compare it to traditional crop production techniques to ensure sustainability and eco-friendly.
-## Existing Methodology - Merits & Demerits :
+## Existing Methodology:
 ### Merits in Existing Model:
 Current agricultural technology solutions have made significant strides in addressing the challenges posed by climate change. 
 Many existing products and systems have demonstrated the ability to gather real-time data on environmental conditions, soil health, and crop performance using advanced sensor networks. This wealth of localized, farm-level data provides valuable insights that can help farmers make more informed decisions about their farming practices. 
