@@ -286,7 +286,7 @@ The system's advanced analytics capabilities enable farmers to anticipate and pr
 
 ### Connectivity and Collaboration:
 The IoT-based solution facilitates seamless connectivity between farmers, enabling the exchange of best practices, real-time updates, and community-driven solutions. This collaborative approach fosters knowledge sharing and supports the collective effort to address the challenges posed by climate change.
-### Results:
+# Results:
 we are mainly trying to focus on three things to overcome the impacts of the climatic changes:
 
 Environmental Control
@@ -312,7 +312,7 @@ Test No | Soil Type | Temperature Level | Humidity Level
 
 3 | Peat | 30°C | 55% RH
 
-# Water Management 
+# Water Management:
 
 Drip irrigation from the poly ponds and sprinklers is one of the most effective methods for poly house farming, as it delivers water and nutrients directly to the plant's root system. This precise application prevents wastage, minimizes evaporation, and reduces water usage.
 
@@ -331,7 +331,7 @@ Test No | Soil Type | Depth (cm) | Moisture Level (%)
   |   | 20 | 40
   |   | 30 | 35
 
-# Expected output
+# Expected output:
 
 ![Circuit diagram](https://private-user-images.githubusercontent.com/159311679/357166890-3a6d8927-41f2-4fda-90b6-7182bbf267cf.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjM2MzcyMzIsIm5iZiI6MTcyMzYzNjkzMiwicGF0aCI6Ii8xNTkzMTE2NzkvMzU3MTY2ODkwLTNhNmQ4OTI3LTQxZjItNGZkYS05MGI2LTcxODJiYmYyNjdjZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwODE0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDgxNFQxMjAyMTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05ZGUwYTc1NDY3NjBhNTFjYWU1NmM3YWUyYTZlYTRlMTc2ZDQ3OGZhMTNjZGQ1YzhiZmI3OGE5ZjNhNzU0MjkxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.aRP2lbqla2yTgcAwwIHchpqAvy5rf9TRHZUIbztF91Y)
 
